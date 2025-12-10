@@ -148,25 +148,3 @@ This folder is what Hugging Face pulls from when building the Space at `OLA007/O
 ├── detection_env/             # Local virtual environment (should be ignored)
 └── README.md                  # (this file) High-level project overview
 ```
-
----
-
-## 6. Pushing to GitHub (top-level repo)
-
-The `.gitignore` at the `detection/` level is configured so that:
-
-- Only source code, configuration, and documentation are tracked.
-- Large or generated files (envs, images, model weights, caches) are not committed.
-
-Typical flow to push to GitHub from the `detection/` directory:
-
-```bash
-git init              # if not already a git repo
-git remote add origin <YOUR_GITHUB_REMOTE_URL>
-
-git add .
-git commit -m "Initial commit: object detection API project"
-git push -u origin main
-```
-
-Adjust the remote and branch names as needed for your GitHub setup.
