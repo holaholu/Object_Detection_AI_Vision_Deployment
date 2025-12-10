@@ -1,0 +1,62 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+ENV/
+env/
+.detection_env/
+
+detection_env/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# ---- OS / Editor ----
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Model / CV / TF caches ----
+.cvlib/
+*.weights
+checkpoints/
+models/
+
+# ---- Images & generated media ----
+images_uploaded/
+images_predicted/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+
+# Keep sample input images folder but ignore its contents by default
+images/*
+!images/.gitkeep
+
+# ---- Hugging Face / Spaces specific ----
+# We keep the ObjectDetection subproject code, but avoid large local artifacts inside it
+ObjectDetection/__pycache__/
+ObjectDetection/*.py[cod]
+ObjectDetection/.cvlib/
+ObjectDetection/*.weights
+
+# ---- Other ----
+*.tmp
+*.bak
+*.orig
+
+FrontEnd/

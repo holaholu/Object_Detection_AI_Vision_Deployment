@@ -6,7 +6,7 @@ from PIL import Image
 import numpy as np
 import cv2
 
-base_url = 'http://localhost:80' # use http://localhost:8000 if you are using the local_api.py
+base_url = 'https://OLA007-ObjectDetection.hf.space/' # use http://localhost:8000 if you are using the local_api.py, https://OLA007-ObjectDetection.hf.space/ if you are using the spaces_api.py, http://localhost:80 if using docker locally
 endpoint = '/detect'
 model = 'yolov3-tiny'
 url = f"{base_url}{endpoint}?model={model}"
